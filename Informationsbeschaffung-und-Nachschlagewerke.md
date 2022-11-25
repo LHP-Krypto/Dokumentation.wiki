@@ -7,6 +7,15 @@ Diese Artikel sind in verschiedene Schwierigkeitsgrade aufgeteilt und reichen vo
 Folgender Link verweist direkt auf die komplette Sammlung der Artikel: https://academy.binance.com/en/articles?page=1
 Folgender Link verweist auf das Glossar: https://academy.binance.com/en/glossary
 
+# Block Explorer
+
+Block Explorer bieten vollständige Einsicht in die Geschehnisse einer BLockchain und erfassen jede Änderung welche seit Bestehen der Blockchain angefallen ist. So kann man im Block Explorer beispielsweise alle Transaktionen, aller Addressen jemals einsehen. 
+
+Außerdem bieten manche Block Explorer zusätzliche Analysetools zu Addressen, Smart Contract und Vielem mehr.  
+
+Des Weiteren ist zu erwähnen, dass generell jede Blockchain über einen solchen Block Explorer verfügt.
+
+Folgender Link leitet weiter auf den Block Explorer der Ethereum Blockchain: https://etherscan.io/
 
 # Dextools
 
