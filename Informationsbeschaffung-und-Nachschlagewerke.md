@@ -2,4 +2,7 @@
 
 Die Biance Academy bietet neben einem Glossar, welches die wichtigsten Begriffe der Blockchain-Welt abdeckt, ebenfalls fortlaufend neue Artikel im Bereich Blockchain und Kryptowährungen. 
 
-Flgender Link verweist direkt dorthin: https://academy.binance.com/en/start-here
+Diese Artikel sind in verschiedene Schwierigkeitsgrade aufgeteilt und reichen von der Erklärung allgemeiner Themen, bis zur Beschreibung komplexer Systeme z.B im DeFi-Bereich.
+
+Folgender Link verweist direkt auf die komplette Sammlung der Artikel: https://academy.binance.com/en/articles?page=1
+Folgender Link verweist auf das Glossar: https://academy.binance.com/en/glossary
