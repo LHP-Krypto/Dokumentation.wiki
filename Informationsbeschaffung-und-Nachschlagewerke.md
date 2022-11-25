@@ -1,6 +1,6 @@
 # Die Binance Academy
 
-Die Biance Academy bietet neben einem Glossar, welches die wichtigsten Begriffe der Blockchain-Welt abdeckt, ebenfalls fortlaufend neue Artikel im Bereich Blockchain und Kryptowährungen. 
+Die Binance Academy bietet neben einem Glossar, welches die wichtigsten Begriffe der Blockchain-Welt abdeckt, ebenfalls fortlaufend neue Artikel im Bereich Blockchain und Kryptowährungen. 
 
 Diese Artikel sind in verschiedene Schwierigkeitsgrade aufgeteilt und reichen von der Erklärung allgemeiner Themen, bis zur Beschreibung komplexer Systeme z.B im DeFi-Bereich.
 
