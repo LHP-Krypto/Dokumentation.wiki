@@ -10,6 +10,6 @@ Folgender Link verweist auf das Glossar: https://academy.binance.com/en/glossary
 
 # Dextools
 
-Dextools ist ein Analyse-und Charttool welches Charts zu allen sich auf Ethereum und seinen Layer-2 befindlichen Token anzeigt. 
+Dextools ist ein Analyse-und Charttool welches Charts zu allen sich auf Ethereum und seinen Layer-2 befindlichen Token anzeigt. Das bedeutet, dass auch Charts von Token, welche auf Ethereum laufen, angesehen können welche noch nicht auf den gängigen Charttools wie beispielsweise Coingecko oder auch Coinmarketcap.
 
 Folgender Link verweist auf die eben genannte Homepage: https://www.dextools.io/app/en/ether
