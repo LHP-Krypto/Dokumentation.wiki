@@ -20,7 +20,7 @@ Folgende Links leiten weiter auf die wichtigsten Block Explorer:
 
 Folgender Link leitet weiter auf den Block Explorer der Ethereum Blockchain: https://etherscan.io/
 
-Folgender Link weitet auf einen Mulitchain Block Explorer weiter: https://blockchair.com/ Unter dem Reiter Explorers auf der Startseite der Website kann die jeweilige Blockchain ausgewählt werden.
+Folgender Link weitet auf einen Mulitchain Block Explorer weiter: https://blockchair.com/ Unter dem Reiter "Explorers" auf der Startseite der Website kann die jeweilige Blockchain ausgewählt werden.
  
 # Dextools
 
