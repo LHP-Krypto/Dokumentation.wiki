@@ -25,4 +25,8 @@ Das bedeutet, dass auch Charts von Token, welche auf Ethereum laufen, angesehen 
 
 Folgender Link verweist auf die eben genannte Homepage: https://www.dextools.io/app/en/ether
 
-# 
+# Opensea
+
+Opensea ist der größte NFT-Marketplace für EVM-Chains. Auf ihm lassen sich Details zu fast allen NFT Projekten finden, welche auf Ethereum laufen. Diese reichen von der Darstellung von Durchschnittspreisen von NFT-Projekten und den dazugehörigen NFT-Token bis hin zum täglich gehandelten Volumen.
+
+Folgender Link leitet weiter zu Opensea: https://opensea.io/
