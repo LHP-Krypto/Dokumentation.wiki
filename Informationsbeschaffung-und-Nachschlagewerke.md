@@ -15,8 +15,13 @@ Außerdem bieten manche Block Explorer zusätzliche Analysetools zu Addressen, S
 
 Des Weiteren ist zu erwähnen, dass generell jede Blockchain über einen solchen Block Explorer verfügt.
 
+Folgende Links leiten weiter auf die wichtigsten Block Explorer: 
+
+
 Folgender Link leitet weiter auf den Block Explorer der Ethereum Blockchain: https://etherscan.io/
 
+Folgender Link weitet auf einen Mulitchain Block Explorer weiter: https://blockchair.com/ Unter dem Reiter Explorers auf der Startseite der Website kann die jeweilige Blockchain ausgewählt werden.
+ 
 # Dextools
 
 Dextools ist ein Analyse-und Charttool welches Charts zu allen sich auf der EVM (Ethereum-Virtual-Machine) befidlichen Token anzeigt.
